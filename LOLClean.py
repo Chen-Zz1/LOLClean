@@ -4,7 +4,7 @@ import os
 import re
 import shutil
 
-rootlist = ['Game', 'LeagueClient', 'Riot Client', 'TCLS', 'WeGameLauncher', 'LOLClean.py']
+rootlist = ['Game', 'LeagueClient', 'Riot Client', 'TCLS', 'WeGameLauncher', 'WeGame', 'LOLClean.py']
 LeagueClientDelDirList = ['FeedBack', 'NetworkAssist', 'TQM']
 date_match = r'\d{4}-\d{2}-\d{2}'
 TCLSDelDirList = 'TP'
